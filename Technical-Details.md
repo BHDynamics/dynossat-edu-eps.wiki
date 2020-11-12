@@ -1,5 +1,3 @@
-# Technical details
-
 ## Overview
 
 ### OBC
