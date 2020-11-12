@@ -384,7 +384,7 @@ Keep in mind the pin denominations are not the ones present in the PQBH40 bus! T
 
 The main purpose of the EPS is to provide regulated power from different sources to the rest of the satellite. It has to generate two relatively high-power (up to 2A) voltage rails, 5V and 3.3V.
 
-![power-blocks](https://i.postimg.cc/NGxBxkn5/Dyn-OSSAT-EDU-Docs.png)
+![power-blocks](https://i.postimg.cc/j5pcwfHT/Dyn-OSSAT-EDU-Docs.png)
 
 Let’s explain this diagram. The core of the EPS is the battery management circuit, which will take both the USB-C voltage (VBUS, typically 5.25V) and the MPPT solar cells voltage (typically 2.5-4.5V) and regulate them to charge a LiPo battery. Then, that battery output will be fed to a pair of DC/DC regulators, one for boosting the voltage to 5V and the other to reduce it to 3.3V.
 
@@ -443,7 +443,7 @@ Luckily, you can easily fix this doing a flash mass erase. You can do it in a fe
  
 The flash will be erased and the CIRCUITPY drive should appear again after a reset.
  
-* If you don’t have access to the REPL, you can write a small Arduino program that performs the erase. To ease things, we provide a .uf2 file that you can just drag to the bootloader’s OBCBOOT drive (press the reset button twice and it should appear). Here is the GitHub link to the source .ino file and the precompiled .uf2 binary:
+* If you don’t have access to the REPL, you can write a small Arduino program that performs the erase. To ease things, we provide a .uf2 file that you can just drag to the bootloader’s EPSBOOT drive (press the reset button twice and it should appear). Here is the GitHub link to the source .ino file and the precompiled .uf2 binary:
  
 SOON
  
@@ -457,7 +457,7 @@ SOON
 
 If you don’t want to use CircuitPython, you can program the board using the Arduino Framework.
 
-The first time you plug the board to the computer, Windows will automatically install the USB drivers. When the process is finished (it should take no more than 30 seconds), you will have a new USB device in the form of a 4 MB disk drive called CIRCUITPY, and a Virtual COM Port available. Since we won’t be using CircuitPython, you can safely ignore it, but we recommend entering the bootloader so the Arduino IDE gets the correct COM port. To do that, just press the reset button twice and you will see a new disk drive named OBCBOOT. The RGB LED will turn on green.
+The first time you plug the board to the computer, Windows will automatically install the USB drivers. When the process is finished (it should take no more than 30 seconds), you will have a new USB device in the form of a 4 MB disk drive called CIRCUITPY, and a Virtual COM Port available. Since we won’t be using CircuitPython, you can safely ignore it, but we recommend entering the bootloader so the Arduino IDE gets the correct COM port. To do that, just press the reset button twice and you will see a new disk drive named EPSBOOT. The RGB LED will turn on green.
 
 Before starting writing code, you will need to install the DynOSSAT Arduino core and board definitions to your IDE. It’s as easy as following these steps:
 
@@ -474,4 +474,4 @@ Before starting writing code, you will need to install the DynOSSAT Arduino core
 
 * It’s done! You just have to select the board on Tools->Boards and the right COM port and start writing Arduino code. DynOSSAT-EDU should be fully compatible with any SAMD-based Arduino library.
 
-**Please note that uploading Arduino programs will delete CircuitPython from the board** (but it won’t erase the SPI flash contents, so your Python code should be safe for later). To recover it, just enter the bootloader (remember, press reset twice) and drag and drop the CircuitPython .uf2 image file to the OBCBOOT drive.
+**Please note that uploading Arduino programs will delete CircuitPython from the board** (but it won’t erase the SPI flash contents, so your Python code should be safe for later). To recover it, just enter the bootloader (remember, press reset twice) and drag and drop the CircuitPython .uf2 image file to the EPSBOOT drive.
