@@ -404,6 +404,16 @@ The reset button pulls the nRESET line of the ATSAMD21 low, resetting the microc
 
 Finally, if you press the reset button twice, the board will enter bootloader mode. A disk drive unit called EPSBOOT will appear on your PC, where you can just drag and drop the .uf2 firmware files without the hassle of needing an external programmer.
 
+### SWD Header
+
+In order to provide low level and debug capabilities to the EPS, we have exposed the ATSAMD21 SWD interface in a pin header, so you can freely connect a suitable programmer (such as a J-Link).
+
+This is the pinout of the interface:
+
+![eps-swd](https://i.postimg.cc/63t59jSx/eps-swd.png)
+
+Keep in mind that these pins are not connected to the PQBH40 bus.
+
 ## Getting started with CircuitPython
 
 It’s time to get your first program running on your OBC! We’re assuming you will be using Windows, but the procedure on other operating systems is basically the same.
