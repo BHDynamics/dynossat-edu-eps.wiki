@@ -406,6 +406,8 @@ The reset button pulls the nRESET line of the ATSAMD21 low, resetting the microc
 
 Finally, if you press the reset button twice, the board will enter bootloader mode. A disk drive unit called EPSBOOT will appear on your PC, where you can just drag and drop the .uf2 firmware files without the hassle of needing an external programmer.
 
+**Important note: if you intend to use the full DynOSSAT-EDU stack, make sure to power it through the EPS! The power stages on the other boards are not rated to power the entire stack.**
+
 ### SWD Header
 
 In order to provide low level and debug capabilities to the EPS, we have exposed the ATSAMD21 SWD interface in a pin header, so you can freely connect a suitable programmer (such as a J-Link).
