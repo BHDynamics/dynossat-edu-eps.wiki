@@ -18,6 +18,8 @@ Since the device boards are standalone, we also offer the possibility of getting
 
 This guide is intended for the OBC and the EPS, since they are the UF2 compatible boards.
 
+**Important note: if you intend to use the full DynOSSAT-EDU stack, make sure to power it through the EPS! The power stages on the other boards are not rated to power the entire stack.**
+
 ### CircuitPython
 
 * Plug the board to a PC through an USB-C cable. The Power LED should turn on.
