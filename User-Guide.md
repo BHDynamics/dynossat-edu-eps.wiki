@@ -432,6 +432,8 @@ If you open the CIRCUITPY drive, you will find, among others, a file called code
 
 Anyway, a more convenient way of writing CircuitPython code exists. The open-source, user-friendly [Mu Editor](https://codewith.mu/) has native CircuitPython support and has an integrated serial terminal, which makes it the ideal choice for developing with these boards.
 
+**Important note: the build you can download from Mu's website is an old build that does not include the latest features, among them DynOSSAT-EDU support. For now, until a new stable build is released, you'll have to use the latest nightly build. [Scroll to the bottom of this page](https://github.com/mu-editor/mu/tree/master/package), select your operating system and download the latest executable (DynOSSAT-EDU support is included from October 23rd).**
+
 If you have the board plugged, Mu will automatically configure everything for you when you open it:
 
 ![mu-example](https://i.postimg.cc/90S3ZVWV/mu-example.png)
