@@ -480,7 +480,7 @@ Before starting writing code, you will need to install the DynOSSAT Arduino core
 * Start the Arduino IDE. Select File -> Preferences:
 * In the “Additional Boards Manager URLs” text box, paste the URL where we store the files:
 
-`https://bhdynamics.github.io/board_index/package_dynossat_index.json`
+`https://bhdynamics.github.io/board_index/package_bhdynamics_index.json`
 
 ![arduino-prefs](https://i.postimg.cc/vZKzyB0G/arduino-prefs.png)
 
