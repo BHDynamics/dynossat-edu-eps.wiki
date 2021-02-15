@@ -34,7 +34,7 @@ We recommend that you use Mu, a simple but functional IDE for CircuitPython with
 Open the latest version of the Arduino IDE. You will have to download the DynOSSAT-EDU boards definitions. Don’t worry, it’s really easy!
 Open the File -> Preferences window. In the Additional Boards Manager URLs field, add the URL to the JSON containing DynOSSAT-EDU boards:
 
-`https://bhdynamics.github.io/arduino-board-index/package_bhdyn_index.json`
+`https://bhdynamics.github.io/board_index/package_bhdynamics_index.json`
 
 * Plug the board (OBC or EPS) to the computer through USB. If you’ve not used the Arduino Framework before or if the CircuitPython firmware is active, a CIRCUITPY disk drive will appear. You can safely ignore it, since you’re not going to use CircuitPython for now.
 * Press the Reset button twice to enter the UF2 bootloader.
